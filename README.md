@@ -67,3 +67,8 @@ The system successfully detects vehicles from traffic footage and highlights the
 
 Tanay Tammineni
 Master’s Student – Computer Science
+## Demo Video
+
+Watch the system detecting vehicles in traffic footage:
+
+https://youtu.be/NtKftp4shCU
